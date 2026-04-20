@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truth Table</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+
+    <video id="bgVideo" class="bg" autoplay loop muted playsinline>
+        <source id="bgSource" src="vid/bg1.mp4" type="video/mp4">
+    </video>
+
+    <audio id="bgAudio" loop>
+        <source id="audioSource" src="aud/Theme 1 Castle.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="hud">
+        <img class="health left" src="assets/left_health.png">
+        <h1 id="titleBtn" class="title-text" title="Click to Change Arena!">TRUTH TABLE</h1>
+        <img class="health right" src="assets/right_health.png">
+    </div>
+
+    <img class="fighter left" src="assets/Ryu.png">
+    <img class="fighter right" src="assets/Chun Li.png">
+
+    <button id="audioToggle" class="audio-btn">🔈 PLAY</button>
+
+    <main class="panel">
+
+        <div id="display">Enter Expression</div>
+
+        <div class="keys">
+            <button>P</button>
+            <button>Q</button>
+            <button>R</button>
+            <button>S</button>
+            <button>T</button>
+
+            <button>(</button>
+            <button>)</button>
+            <button>¬</button>
+            <button>∧</button>
+            <button>∨</button>
+            <button>→</button>
+
+            <button>↔</button>
+            <button>BACKSPACE</button>
+            <button>CLEAR</button>
+            <button>FIGHT!</button>
+        </div>
+
+        <div id="battleResults">
+            <h3 id="resultTitle" style="display: none; margin-top: 30px; color: yellow;">BATTLE LOG</h3>
+            <table id="generatedTable"></table>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

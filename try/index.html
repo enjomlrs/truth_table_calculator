@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Truth Table Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Truth Table Calculator</h1>
+
+        <div class="input-section">
+            <input type="text" id="expression" placeholder="Type or click buttons..." autocomplete="off">
+
+            <div class="button-group">
+                <p>Variables</p>
+                <div class="grid">
+                    <button class="btn-var" onclick="addInput('P')">p</button>
+                    <button class="btn-var" onclick="addInput('Q')">q</button>
+                    <button class="btn-var" onclick="addInput('R')">r</button>
+                    <button class="btn-var" onclick="addInput('S')">s</button>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <p>Operators</p>
+                <div class="grid">
+                    <button class="btn-op" onclick="addInput('~')">~</button>
+                    <button class="btn-op" onclick="addInput('∧')">∧</button>
+                    <button class="btn-op" onclick="addInput('∨')">∨</button>
+                    <button class="btn-op" onclick="addInput('→')">→</button>
+                    <button class="btn-op" onclick="addInput('↔')">↔</button>
+                    <button class="btn-op" onclick="addInput('(')">(</button>
+                    <button class="btn-op" onclick="addInput(')')">)</button>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="delete-btn" onclick="removeLast()">⌫</button>
+                <button id="clear-btn" onclick="clearInput()">Clear</button>
+                <button id="generate-btn">Generate Table</button>
+            </div>
+
+        </div>
+
+        <div id="table-container"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
